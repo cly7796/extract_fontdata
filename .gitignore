@@ -1,0 +1,14 @@
+# Node
+*.log
+*.log.*
+node_modules
+
+out/
+dist/
+
+.revision
+.user.ini
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
